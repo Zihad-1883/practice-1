@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared style */
+ .btn{
+    color: rgba(255, 255, 255, 1);
+    background: rgba(255, 89, 89, 1);
+    border: none;
+    padding: 16px 20.5px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 5px;
+ }
+
+ .light-paragraph{
+    color: rgba(112, 112, 112, 1);
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 28px;
+ }
+
+ /* header style */
+ header div{
+    width: 100%;
+    max-width: 1990px;
+    height: 669px;
+    background-image: url('donate-today/images/donation13.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+
+ header h1{
+    color: rgba(255, 255, 255, 1);
+    font-size: 4rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 79px;
+    margin-bottom: 20px;
+ }
+
+ header p{
+    color: rgba(255, 255, 255, 1);
+    font-size: 1.1rem;
+    font-weight: 400;
+    font-family: Poppins;
+    line-height: 28px;
+    text-align: center;
+    margin-bottom: 30px;
+ }
+
+ /* donate-section style */
+
+ .donate{
+    
+    width: 100%;
+    max-width: 1990px;
+    text-align: center;
+    margin-top: 130px;
+ }
+
+ .donate h1{
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 54px;
+    color: rgba(18, 18, 18, 1);
+    margin-bottom: 19px;
+ }
+
+ .donate .donate-parent{
+   
+    margin: 0 auto;
+    width: 60%;
+  
+ }
+
+.donate .donate-parent .amount-container{
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 50px;
+    margin-bottom: 60px;
+ }
+
+ .donate .donate-parent .amount-container .amount{
+     background-color: rgba(250, 250, 250, 1); 
+     padding: 25px 25px;
+ }
+
+  .donate .donate-parent .amount-container .amount h1{
+    color: rgba(112, 112, 112, 1);
+    font-size: 1.9rem;
+    font-size: 1.9rem;
+    font-weight: 700;
+  }
+
+   .donate .donate-parent .amount-container #two-hundred-tk{
+    border: 2px solid rgba(255, 89, 89, 1);
+    border-radius: 5px;
+    background: rgba(255, 238, 238, 1);
+    }
+
+ .donate .donate-parent .amount-container #two-hundred-tk h1{
+    color: rgba(255, 89, 89, 1);
+    font-weight: 700;
+ }
+
+ .donate .donate-parent .lighter-paragraph{
+    color: rgba(179, 179, 179, 1);
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+ }
+
+ .donate .donate-parent button{
+    margin-top: 30px;
+ }
+
+ /* plan-section style */
+
+ .donate-plan{
+    width: 100%;
+    max-width: 1990px;
+    text-align: center;
+    margin-top: 130px;
+ }
+
+ .donate-plan .donate-plan-parent{
+    margin: 0 auto;
+    width: 80%;
+ }
+
+ .donate-plan .donate-plan-parent h1{
+    color: rgba(18, 18, 18, 1);
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+ }
+
+ .donate-plan .donate-plan-parent .plan-container{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    gap: 24px;
+ }
+
+ .donate-plan .donate-plan-parent .plan-container .plan{
+    border-radius: 5px;
+    background: rgba(79, 157, 166, 0.1);
+    width: 25%;
+    border: 1px solid;
+    text-align: left;
+ }
+.donate-plan .donate-plan-parent .plan-container .plan img{
+    margin-left: 23px;
+    margin-top: 63px;
+}
+.donate-plan .donate-plan-parent .plan-container .plan h3{
+    color: rgba(18, 18, 18, 1);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 32px;
+    margin-bottom: 16px;
+    margin-left: 23px;
+}
+
+.donate-plan .donate-plan-parent .plan-container .plan p{
+    color: rgba(112, 112, 112, 1);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-left: 23px;
+    margin-bottom: 54px;
+}
+ .donate-plan .donate-plan-parent .plan-container #shelter{
+    border-radius: 5px;
+    background: rgba(255, 89, 89, 0.1);
+ }
+
+ .donate-plan .donate-plan-parent .plan-container #education{
+    border-radius: 5px;
+    background: rgba(255, 244, 214, 1);
+ }
+
+
+
+
+
+
+
+
+ @media screen and (max-width:576px){
+    header div{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        justify-items: center;
+    }
+
+    header h1{
+    color: rgba(255, 255, 255, 1);
+    font-size: 3rem;
+    font-weight: 600;
+    text-align: center;
+    /* line-height: 50px; */
+    margin-bottom: 20px;
+    }
+
+    .btn{
+        margin-bottom: 30px;
+    }
+
+    .donate{
+        margin-top: 70px;
+    }
+
+    .donate .donate-parent{
+        width: 95%;
+        height: auto;
+    }
+
+    .donate .donate-parent .amount-container{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .donate .donate-parent .amount-container .amount:last-child{
+        grid-column: span 2;
+        width: 50%;
+        margin: 0 auto;
+      
+    }
+
+    .donate-plan{
+        margin-top: 70px;
+    }
+
+    .donate-plan .donate-plan-parent .plan-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .donate-plan .donate-plan-parent .plan-container .plan{
+        width: 100%;
+    }
+ }
+
+
+ @media screen and (min-width:577px) and (max-width:992px){
+        header div{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        justify-items: center;
+    }
+
+    header h1{
+    color: rgba(255, 255, 255, 1);
+    font-size: 3rem;
+    font-weight: 600;
+    text-align: center;
+    /* line-height: 50px; */
+    margin-bottom: 20px;
+    }
+
+    .btn{
+        margin-bottom: 30px;
+    }
+
+    .donate{
+        margin-top: 70px;
+    }
+
+    .donate .donate-parent{
+        width: 95%;
+        height: auto;
+    }
+
+    .donate .donate-parent .amount-container{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .donate .donate-parent .amount-container .amount:last-child{
+        grid-column: span 2;
+        width: 50%;
+        margin: 0 auto;
+      
+    }
+
+        .donate-plan{
+        margin-top: 70px;
+    }
+
+    .donate-plan .donate-plan-parent .plan-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .donate-plan .donate-plan-parent .plan-container .plan{
+        width: 100%;
+    }
+ }
