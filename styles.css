@@ -189,8 +189,66 @@
  }
 
 
+ /* contribution style */
+
+ .contribution{
+    /* border: 1px solid blue; */
+    width: 100%;
+    max-width: 1990px;
+    margin-top: 110px;
+ }
+
+ .contribution .contribution-contaienr{
+    /* border: 1px solid black; */
+    display: flex;
+    width: 75%;
+    margin: 0 auto 100px;
+    justify-content: center;
+    /* gap: 300px; */
+ }
+
+ .contribution .contribution-contaienr .contribution-content{
+    /* border: 1px solid blueviolet; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 200px;
+ }
+
+ .contribution .contribution-contaienr .contribution-content h1,
+ .contribution-contaienr-two .contribution-content h1{
+    color: rgba(18, 18, 18, 1);
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 3.2rem;
+    margin-bottom: 20px;
+ }
+
+  .contribution .contribution-contaienr .contribution-content p,
+  .contribution-contaienr-two .contribution-content p{
+    margin-bottom: 25px;
+  }
+
+ .contribution .contribution-contaienr img,
+ .contribution .contribution-contaienr-two img{
+   width: 35%;
+ }
 
 
+ .contribution-contaienr-two{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 75%;
+    margin: 0 auto ;
+    justify-content: center;
+ }
+
+ .contribution-contaienr-two .contribution-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 200px;
+ }
 
 
 
@@ -252,6 +310,33 @@
     .donate-plan .donate-plan-parent .plan-container .plan{
         width: 100%;
     }
+
+    .contribution{
+      margin-top: 70px;
+    }
+
+    .contribution .contribution-contaienr,
+    .contribution-contaienr-two {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 95%;
+    margin: 0 auto;
+    justify-content: center;
+    padding: 20px;
+    /* gap: 300px; */
+   }
+
+   .contribution .contribution-contaienr .contribution-content,
+   .contribution-contaienr-two .contribution-content{
+      padding: 20px;
+   }
+
+   .contribution .contribution-contaienr img, .contribution .contribution-contaienr-two img{
+      width: 100%;
+   }
+
+
  }
 
 
@@ -312,4 +397,29 @@
     .donate-plan .donate-plan-parent .plan-container .plan{
         width: 100%;
     }
+
+     .contribution{
+      margin-top: 70px;
+    }
+
+    .contribution .contribution-contaienr,
+    .contribution-contaienr-two {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 95%;
+    margin: 0 auto;
+    justify-content: center;
+    padding: 20px;
+    /* gap: 300px; */
+   }
+
+   .contribution .contribution-contaienr .contribution-content,
+   .contribution-contaienr-two .contribution-content{
+      padding: 20px;
+   }
+
+   .contribution .contribution-contaienr img, .contribution .contribution-contaienr-two img{
+      width: 100%;
+   }
  }
